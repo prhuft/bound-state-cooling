@@ -1,0 +1,20 @@
+[project]
+name = "bound-state-cooling"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Preston Huft", email = "gothrowayo@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "qutip>=5.3.1",
+    "sympy>=1.14.0",
+]
+
+[project.scripts]
+bound-state-cooling = "bound_state_cooling:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
